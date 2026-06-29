@@ -97,4 +97,3 @@ The project implements **Default Deny** security rules in Firestore. Access to u
 - [ ] Real-time sentiment analysis dashboard.
 
 ---
-Developed with ❤️ using Google AI Studio.
